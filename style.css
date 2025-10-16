@@ -1,0 +1,371 @@
+/* ...existing code... */
+
+/* ============================
+   Fonte e estilo base (global)
+   - Define fonte, alinhamento central da página e fundo.
+   ============================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    display: flex;                /* centraliza mockup na página */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    margin-top: 30px;
+}
+
+/* ============================
+   Mockup do aparelho (container)
+   - Largura/altura fixas para simular um celular
+   - Contorno preto e sombra
+   ============================ */
+.phone-mockup {
+    width: 375px;
+    height: 812px;
+    background-color: #fff;
+    border: 6px solid #000;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden; /* evita overflow das telas internas */
+}
+
+/* ============================
+   Estrutura de tela (cada "página")
+   - Cada .screen representa uma tela do app
+   ============================ */
+.screen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Área principal de conteúdo dentro da tela (rolagem)
+   - .content é a parte que sobe/rola internamente
+*/
+.content {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* ============================
+   Tela Home
+   - Layout vertical centralizado com gradiente
+   ============================ */
+#home-screen .content {
+    background: linear-gradient(180deg, #4DD0E1, #135D66);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+/* Logo e subtítulo da tela inicial */
+.logo-container .logo {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+.logo-container .subtitle {
+    font-size: 14px;
+    font-weight: 300;
+}
+
+/* Bloco de funcionalidades / atalhos (ícones) */
+.features {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* Círculo que envolve o ícone */
+.feature-item .icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.feature-item img {
+    width: 50px;
+    height: 50px;
+}
+
+/* Botão principal (call-to-action) */
+.main-button {
+    background-color: white;
+    color: #135D66;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    width: 80%;
+}
+
+/* ============================
+   Tela Consumo
+   - Estilos para área de consumo/gráfico e dicas
+   ============================ */
+.consumo-content {
+    background-color: #E0F7FA;
+    padding-top: 40px;
+}
+.consumo-header {
+    text-align: center;
+    color: #00796B;
+}
+.consumo-header h2 {
+    margin: 0;
+}
+.consumo-header p {
+    font-size: 14px;
+    color: #004D40;
+}
+
+/* Container do gráfico */
+.chart-container {
+    padding: 20px 0;
+    text-align: center;
+}
+.consumo-chart {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Caixa de alerta (destaque) */
+.alert-box {
+    background-color: #FFFDE7;
+    border-left: 5px solid #FFC107;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+/* Caixa de dicas (lista) */
+.dicas-box {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+}
+.dicas-box h3 {
+    margin-top: 0;
+    color: #00796B;
+}
+.dicas-box ol {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+/* ============================
+   Tela Recompensas
+   - Pontuação, opções de troca e parcerias
+   ============================ */
+.recompensas-content {
+    background: linear-gradient(180deg, #4DD0E1, #e3fdfd);
+    color: #004D40;
+}
+.points-header {
+    text-align: center;
+    padding: 20px 0;
+}
+.points-value {
+    font-size: 48px;
+    font-weight: 700;
+}
+.points-label {
+    font-size: 16px;
+    margin-top: -5px;
+}
+
+/* Bloco de opções para trocar pontos */
+.exchange-points, .exclusive-partners {
+    margin-bottom: 20px;
+}
+.exchange-options {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+.option {
+    font-size: 12px;
+}
+/* Fundo branco para o ícone dentro da opção */
+.option .icon-bg {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 5px;
+    font-size: 24px;
+}
+
+/* Cartões de parceiros (estilo visual) */
+.partner-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.partner-card.cemig { border-left: 5px solid #00796B; }
+.partner-card.americanas { border-left: 5px solid #F44336; }
+.partner-card strong { display: block; font-size: 18px; }
+.partner-card small { color: #777; }
+
+/* ============================
+   Tela Perfil
+   - Avatar, anel de consumo, cards e notificações
+   ============================ */
+.perfil-content {
+    background-color: #F4F9F9;
+}
+.perfil-header {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+}
+.profile-pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+.perfil-header h3 {
+    flex-grow: 1;
+    margin: 0;
+    font-weight: 600;
+}
+.perfil-header .fa-bell {
+    font-size: 20px;
+}
+
+/* Caixa que mostra anel/indicador de consumo */
+.consumo-ring {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin: 10px 0;
+}
+.ring-chart {
+    width: 150px;
+    height: 150px;
+    border: 15px solid #E0E0E0;
+    border-top-color: #4CAF50;
+    border-right-color: #f44336;
+    border-bottom-color: #FFC107;
+    border-radius: 50%;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(45deg); /* Ajuste visual do anel */
+}
+/* Desfaz rotação apenas para o texto dentro do anel */
+.ring-chart span, .ring-chart strong { transform: rotate(-45deg); }
+.ring-chart strong { font-size: 28px; }
+.ring-chart small { font-size: 14px; font-weight: 400; }
+
+.meta-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* Grid de opções do perfil (dois por linha) */
+.perfil-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 20px 0;
+}
+.grid-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Notificações - cards pequenos */
+.notificacoes h4 {
+    margin-bottom: 10px;
+}
+.notificacao-cards {
+    display: flex;
+    gap: 10px;
+}
+.notificacao-cards .card {
+    flex: 1;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+.card.warning { background-color: #FFF9C4; }
+.card.info { background-color: #C8E6C9; }
+
+/* ============================
+   Navegação inferior (bottom nav)
+   - Barra fixa na parte inferior de cada screen
+   ============================ */
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #ffffff;
+    padding: 10px 0;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+    border-top: 1px solid #eee;
+}
+
+/* Links na navegação
+   - são estilizados como colunas com ícone e label
+*/
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #9E9E9E;
+    font-size: 12px;
+}
+
+/* Estado ativo do item de navegação */
+.nav-item.active {
+    color: #00796B; /* Cor verde para o item ativo */
+}
+
+.nav-item i {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+/* ============================
+   Observações finais:
+   - Não altere seletores sem testar; comentários existem
+     apenas para leitura e não alteram o comportamento.
+   - Para responsividade, considere ajustar .phone-mockup
+     com media queries se quiser ver em larguras menores.
+   ============================ */
+
+/* ...existing code... */

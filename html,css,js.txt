@@ -1,0 +1,665 @@
+[
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ecopower App</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </head>
+
+    <body>
+
+        <div class="phone-mockup">
+
+            <div class="screen" id="home-screen">
+                <div class="content">
+                    <div class="logo-container">
+                        <h1 class="logo">ECONOPOWER</h1>
+                        <p class="subtitle">ENERGIA QUE GERA RECOMPENSA</p>
+                    </div>
+
+                    <section class="features">
+
+                        <div class="feature-item">
+                            <div href="#consumo-screen" class="nav-item">
+                                <img class="icon-circle" src="Economize.png" alt="Economize">
+                            </div>
+                            <p>Economize</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div href="#recompensas-screen" class="nav-item">
+                                <img class="icon-circle" src="Troque.png" alt="Troque">
+                            </div>
+                            <p>Troque</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div>
+                                <img class="icon-circle" src="Ganhe.png" alt="Ganhe">
+                            </div>
+                            <p>Ganhe</p>
+                        </div>
+
+                    </section>
+
+                    <button class="main-button" href>
+                        <div href="#perfil-screen" class="nav-item">SUA ENERGIA VALE MAIS</div>
+                    </button>
+                </div>
+                <nav class="bottom-nav">
+                    <a href="#home-screen" class="nav-item active"><i class="fas fa-home"></i> Home</a>
+                    <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                    <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                    <a href="#perfil-screen" class="nav-item"><i class="fas fa-user"></i> Perfil</a>
+                </nav>
+            </div>
+
+            <div class="screen" id="consumo-screen" style="display: none;">
+                <div class="content consumo-content">
+                    <div class="consumo-header">
+                        <h2>SEU CONSUMO</h2>
+                        <p>Menene rieme enerae rica</p>
+                    </div>
+                    <div class="chart-container">
+                        <img src="IMG-20251003-WA0009.jpg" alt="Gráfico de Consumo" class="consumo-chart">
+                    </div>
+                    <div class="alert-box">
+                        <p><strong>Pico de Consumo detectado ontem!</strong> Desligue aparelhos em stand-by.</p>
+                    </div>
+                    <div class="dicas-box"
+                        style="background-color:#f9f9f9; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+                        <h3> Dicas para Economizar Energia</h3>
+                        <ol style="padding-left:20px;">
+                            <li>🌞 Use luz natural sempre que possível</li>
+                            <li>💡 Apague as luzes ao sair de um cômodo</li>
+                            <li>🚿 Use o chuveiro na posição “verão” nos dias quentes</li>
+                            <li>🔌 Desligue aparelhos da tomada quando não estiver usando</li>
+                            <li>🖥️ Coloque o computador em modo de hibernação</li>
+                            <li>🧺 Lave roupas com carga cheia para evitar desperdício</li>
+                            <li>❄️ Mantenha portas e janelas fechadas com o ar-condicionado ligado</li>
+                            <li>🌀 Prefira ventiladores ao invés de ar-condicionado sempre que possível</li>
+                        </ol>
+                    </div>
+                </div>
+                <nav class="bottom-nav">
+                    <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                    <a href="#consumo-screen" class="nav-item active"><i class="fas fa-chart-line"></i> Consumo</a>
+                    <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                    <a href="#perfil-screen" class="nav-item"><i class="fas fa-user"></i> Perfil</a>
+                </nav>
+            </div>
+
+            <div class="screen" id="recompensas-screen" style="display: none;">
+
+                <div class="content recompensas-content">
+
+                    <div class="points-header" style="padding-top: 40px;">
+                        <span class="points-value">1.850</span>
+                        <p class="points-label"><i class="fas fa-leaf"></i> Seus Eco Pontos</p>
+                    </div>
+
+                    <div class="exchange-points">
+                        <h4>Troque Seus Pontos</h4>
+                        <div class="exchange-options">
+                            <div class="option">
+                                <div class="icon-bg"><i class="fas fa-percent"></i></div>
+                                <span>Desconto na Conta</span>
+                            </div>
+                            <div class="option">
+                                <div class="icon-bg"><i class="fas fa-bus"></i></div>
+                                <span>Vale-Transporte</span>
+                            </div>
+                            <div class="option">
+                                <div class="icon-bg"><i class="fas fa-box-open"></i></div>
+                                <span>Produtos Sustentáveis</span>
+                            </div>
+                            <div class="option">
+                                <div class="icon-bg"><i class="fas fa-lightbulb"></i></div>
+                                <span>Sorteios</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exclusive-partners">
+
+                        <h4>Parcerias Exclusivas</h4>
+
+                        <div class="partner-card cemig">
+                            <span>CEMIG</span>
+                            <strong>Até R$50 em LED</strong>
+                        </div>
+
+                        <div class="partner-card americanas">
+                            <span>15% OFF</span>
+                            <strong>Lojas Americanas</strong>
+                            <small>Até Naadmin</small>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <nav class="bottom-nav">
+                    <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                    <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                    <a href="#recompensas-screen" class="nav-item active"><i class="fas fa-gift"></i> Recompensas</a>
+                    <a href="#perfil-screen" class="nav-item"><i class="fas fa-user"></i> Perfil</a>
+                </nav>
+            
+            </div>
+
+            <div class="screen" id="perfil-screen" style="display: none;">
+
+                <div class="content perfil-content">
+
+                    <div class="perfil-header">
+                        <img src="https://i.imgur.com/Asa22sM.png" alt="Ana Silva" class="profile-pic">
+                        <h3>Olá, Ana Silva!</h3>
+                        <i class="fas fa-bell"></i>
+                    </div>
+
+                    <div class="consumo-ring">
+                        <p>Dentro da meta</p>
+                        <div class="ring-chart">
+                            <span>Consumo attual:</span>
+                            <strong>120 <small>kWh</small></strong>
+                        </div>
+                        <div class="meta-info">
+                            <span>Meta do mês: <strong>150 kWh</strong></span>
+                            <span>Economia: <strong>10% vs mês anterior</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="perfil-grid">
+                        <div class="grid-item"><i class="fas fa-star"></i> Meus Eco Pontos</div>
+                        <div class="grid-item"><i class="fas fa-trophy"></i> Recompensas disponíveis</div>
+                        <div class="grid-item">Ranking</div>
+                        <div class="grid-item">Desafios ativos</div>
+                    </div>
+
+                    <div class="notificacoes">
+                        <h4>Notificações em destaque</h4>
+                        <div class="notificacao-cards">
+                            <div class="card warning">
+                                <p>Seu consumo está aumentando! Tente reduzir nas próximas horas.</p>
+                            </div>
+                            <div class="card info">
+                                <p>Dica: Lembre-se de desligar a TV da tomada!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <nav class="bottom-nav">
+                    <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                    <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                    <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                    <a href="#perfil-screen" class="nav-item active"><i class="fas fa-user"></i> Perfil</a>
+                </nav>
+
+            </div>
+
+            <div class="screen" id="troca-screen" style="display: none;">
+
+                <div class="content troca-content">
+
+                    <div>
+
+                    </div>
+                
+                </div>
+
+                <nav class="bottom-nav">
+                    <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                    <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                    <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                    <a href="#perfil-screen" class="nav-item active"><i class="fas fa-user"></i> Perfil</a>
+                </nav>
+
+            </div>
+        
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+
+    </html>]
+
+_____________________________________________________________________________________________________________________________________________________
+document.addEventListener('DOMContentLoaded', function () {
+    const navLinks = document.querySelectorAll('.nav-item');
+    const screens = document.querySelectorAll('.screen');
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', function (event) {
+            event.preventDefault();
+
+            // Oculta todas as telas
+            screens.forEach(screen => {
+                screen.style.display = 'none';
+            });
+
+            // Mostra a tela correspondente
+            const targetId = this.getAttribute('href');
+            document.querySelector(targetId).style.display = 'flex';
+
+            // Atualiza a classe 'active' para todos os links de um mesmo menu
+            const parentNav = this.closest('.bottom-nav');
+            parentNav.querySelectorAll('.nav-item').forEach(nav => {
+                nav.classList.remove('active');
+            });
+            
+            // Adiciona a classe 'active' ao link clicado e aos seus equivalentes em outros menus
+            document.querySelectorAll(`.nav-item[href="${targetId}"]`).forEach(activeLink => {
+                activeLink.classList.add('active');
+            });
+        });
+    });});
+
+_____________________________________________________________________________________________________________________________________________________
+.style {
+    /* Importa a fonte Poppins do Google Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    /* Estilos para telas pequenas (celulares) */
+    @media (max-width: 480px) {
+    .phone-mockup {
+        width: 100%;
+        height: auto;
+        border: none;
+        box-shadow: none;
+    }
+    }
+
+    /* Estilo geral do corpo da página */
+    body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    margin-top: 30px;
+    }
+
+    /* Moldura do celular */
+    .phone-mockup {
+    width: 375px;
+    height: 812px;
+    background-color: #fff;
+    border: 6px solid #000;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+    }
+
+    /* Estilo base das telas */
+    .screen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    }
+
+    /* Área de conteúdo das telas */
+    .content {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+    }
+
+    /* --- Tela Home --- */
+    #home-screen .content {
+    background: linear-gradient(180deg, #4DD0E1, #135D66);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    text-align: center;
+    }
+
+    /* Estilo do logo */
+    .logo-container .logo {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    }
+
+    /* Subtítulo abaixo do logo */
+    .logo-container .subtitle {
+    font-size: 14px;
+    font-weight: 300;
+    }
+
+    /* Container dos ícones de funcionalidades */
+    .features {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    }
+
+    /* Cada item de funcionalidade */
+    .feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+
+    /* Círculo que envolve o ícone */
+    .feature-item .icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Ícone dentro do círculo */
+    .feature-item img {
+    width: 50px;
+    height: 50px;
+    }
+
+    /* Botão principal da tela inicial */
+    .main-button {
+    background-color: white;
+    color: #135D66;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    width: 80%;
+    }
+
+    /* --- Tela Consumo --- */
+    .consumo-content {
+    background: linear-gradient(180deg, #4DD0E1, #135D66);
+    padding-top: 40px;
+    }
+
+    /* Cabeçalho da tela de consumo */
+    .consumo-header {
+    text-align: center;
+    color: #00796B;
+    }
+
+    .consumo-header h2 {
+    margin: 0;
+    }
+
+    .consumo-header p {
+    font-size: 14px;
+    color: #004D40;
+    }
+
+    /* Container do gráfico */
+    .chart-container {
+    padding: 20px 0;
+    text-align: center;
+    }
+
+    .consumo-chart {
+    width: 100%;
+    max-width: 300px;
+    }
+
+    /* Caixa de alerta */
+    .alert-box {
+    background-color: #FFFDE7;
+    border-left: 5px solid #FFC107;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    }
+
+    /* Caixa de dicas */
+    .dicas-box {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    }
+
+    .dicas-box h3 {
+    margin-top: 0;
+    color: #00796B;
+    }
+
+    .dicas-box ol {
+    padding-left: 20px;
+    line-height: 1.8;
+    }
+
+    /* --- Tela Recompensas --- */
+    .recompensas-content {
+    background: linear-gradient(180deg, #4DD0E1, #135D66);
+    color: #004D40;
+    }
+
+    /* Cabeçalho dos pontos */
+    .points-header {
+    text-align: center;
+    padding: 20px 0;
+    }
+
+    .points-value {
+    font-size: 48px;
+    font-weight: 700;
+    }
+
+    .points-label {
+    font-size: 16px;
+    margin-top: -5px;
+    }
+
+    /* Seções de troca e parcerias */
+    .exchange-points, .exclusive-partners {
+    margin-bottom: 20px;
+    }
+
+    /* Opções de troca de pontos */
+    .exchange-options {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    }
+
+    .option {
+    font-size: 12px;
+    }
+
+    .option .icon-bg {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 5px;
+    font-size: 24px;
+    }
+
+    /* Cartões de parceiros */
+    .partner-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Estilo específico para parceiros */
+    .partner-card.cemig {
+    border-left: 5px solid #00796B;
+    }
+
+    .partner-card.americanas {
+    border-left: 5px solid #F44336;
+    }
+
+    .partner-card strong {
+    display: block;
+    font-size: 18px;
+    }
+
+    .partner-card small {
+    color: #777;
+    }
+
+    /* --- Tela Perfil --- */
+    .perfil-content {
+    background-color: #F4F9F9;
+    }
+
+    /* Cabeçalho do perfil */
+    .perfil-header {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    }
+
+    .profile-pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    }
+
+    .perfil-header h3 {
+    flex-grow: 1;
+    margin: 0;
+    font-weight: 600;
+    }
+
+    .perfil-header .fa-bell {
+    font-size: 20px;
+    }
+
+    /* Anel de consumo */
+    .consumo-ring {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin: 10px 0;
+    }
+
+    .ring-chart {
+    width: 150px;
+    height: 150px;
+    border: 15px solid #E0E0E0;
+    border-top-color: #4CAF50;
+    border-right-color: #f44336;
+    border-bottom-color: #FFC107;
+    border-radius: 50%;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(45deg); /* Ajuste inicial do anel */
+    }
+
+    /* Desfaz a rotação para o texto */
+    .ring-chart span, .ring-chart strong {
+    transform: rotate(-45deg);
+    }
+
+    .ring-chart strong {
+    font-size: 28px;
+    }
+
+    .ring-chart small {
+    font-size: 14px;
+    font-weight: 400;
+    }
+
+    /* Informações de meta */
+    .meta-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 15px;
+    }
+
+    /* Grid de informações do perfil */
+    .perfil-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 20px 0;
+    }
+
+    .grid-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    }
+
+    /* Notificações */
+    .notificacoes h4 {
+    margin-bottom: 10px;
+    }
+
+    .notificacao-cards {
+    display: flex;
+    gap: 10px;
+    }
+
+    .notificacao-cards .card {
+    flex: 1;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 13px;
+    }
+
+    /* Tipos de notificações */
+    .card.warning {
+    background-color: #FFF9C4;
+    }
+
+    .card.info {
+    background-color: #C8E6C9;
+    }
+
+    /* --- Navegação inferior --- */
+    .bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #ffffff;
+    padding: 10px 0;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    border-top: 1px solid #eee;
+    }
+
+    .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #9E9E9E;
+    font-size: 12px;
+    }
+
+    .nav-item.active {
+    color: #00796B; /* Cor verde para o item ativo */
+    }
+
+    .nav-item i {
+    font-size: 20px;
+    margin-bottom: 4px;
+    }}

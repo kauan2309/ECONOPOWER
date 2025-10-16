@@ -1,0 +1,253 @@
+[
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecopower App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="phone-mockup">
+
+        <div class="screen" id="home-screen">
+            <div class="content">
+                <div class="logo-container">
+                    <h1 class="logo">ECONOPOWER</h1>
+                    <p class="subtitle">ENERGIA QUE GERA RECOMPENSA</p>
+                </div>
+
+                <section class="features">
+
+                    <div class="feature-item" >
+                        <div href="#consumo-screen" class="nav-item">
+                            <img class="icon-circle" src="Economize.png" alt="Economize"style="background-color: black;">
+                        </div>
+                        <p>Economize</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div href="#recompensas-screen" class="nav-item">
+                            <img class="icon-circle" src="Troque.png" alt="Troque">
+                        </div>
+                        <p>Troque</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div>
+                            <img class="icon-circle" src="Ganhe.png" alt="Ganhe">
+                        </div>
+                        <p>Ganhe</p>
+                    </div>
+
+                </section>
+
+                <button class="main-button" href>
+                    <div href="#perfil-screen" class="nav-item">SUA ENERGIA VALE MAIS</div>
+                </button>
+            </div>
+            <nav class="bottom-nav">
+                <a href="#home-screen" class="nav-item active"><i class="fas fa-home"></i> Home</a>
+                <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                <a href="#perfil-screen" class="nav-item"><i class="fas fa-user"></i> Perfil</a>
+            </nav>
+        </div>
+
+        <div class="screen" id="consumo-screen" style="display: none;">
+            <div class="content consumo-content">
+                <div class="consumo-header">
+                    <h2>SEU CONSUMO</h2>
+                    <p>Monitoramento de energia em tempo real</p>
+                </div>
+                <div class="chart-container">
+                    <img src="grafico.png" alt="Gráfico de Consumo" class="consumo-chart">
+                </div>
+                <div class="alert-box">
+                    <p><strong>Pico de Consumo detectado ontem!</strong> Desligue aparelhos em stand-by.</p>
+                </div>
+                <div class="dicas-box"
+                    style="background-color:#f9f9f9; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+                    <h3> Dicas para Economizar Energia</h3>
+                    <ol style="padding-left:20px;">
+                        <li>🌞 Use luz natural sempre que possível</li>
+                        <li>💡 Apague as luzes ao sair de um cômodo</li>
+                        <li>🚿 Use o chuveiro na posição “verão” nos dias quentes</li>
+                        <li>🔌 Desligue aparelhos da tomada quando não estiver usando</li>
+                        <li>🖥️ Coloque o computador em modo de hibernação</li>
+                        <li>🧺 Lave roupas com carga cheia para evitar desperdício</li>
+                        <li>❄️ Mantenha portas e janelas fechadas com o ar-condicionado ligado</li>
+                        <li>🌀 Prefira ventiladores ao invés de ar-condicionado sempre que possível</li>
+                    </ol>
+                </div>
+            </div>
+            <nav class="bottom-nav">
+                <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                <a href="#consumo-screen" class="nav-item active"><i class="fas fa-chart-line"></i> Consumo</a>
+                <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                <a href="#perfil-screen" class="nav-item"><i class="fas fa-user"></i> Perfil</a>
+            </nav>
+        </div>
+
+        <div class="screen" id="recompensas-screen" style="display: none;">
+
+            <div class="content recompensas-content">
+
+                <div class="points-header" style="padding-top: 40px;">
+                    <span class="points-value">1.850</span>
+                    <p class="points-label"><i class="fas fa-leaf"></i> Seus Eco Pontos</p>
+                </div>
+
+                <div class="exchange-points">
+                    <h4>Troque Seus Pontos</h4>
+                    
+                    <div class="exchange-options">
+                        <div class="option">
+                            <div class="icon-bg">
+                                <i class="fas fa-percent"></i>
+                            </div>
+                            <span>Desconto na Conta<span>
+                        </div>
+                        <div class="option">
+                            <div class="icon-bg"><i class="fas fa-bus"></i></div>
+                            <span>Vale-Transporte</span>
+                        </div>
+                        <div class="option">
+                            <div class="icon-bg"><i class="fas fa-box-open"></i></div>
+                            <span>Produtos Sustentáveis</span>
+                        </div>
+                        <div class="option">
+                            <div class="icon-bg"><i class="fas fa-lightbulb"></i></div>
+                            <span>Sorteios</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exclusive-partners">
+
+                    <h4>Parcerias Exclusivas</h4>
+
+                    <div class="partner-card cemig">
+                        <span>CEMIG</span>
+                        <strong>Até R$50 em LED</strong>
+                    </div>
+
+                    <div class="partner-card americanas">
+                        <span>15% OFF</span>
+                        <strong>Lojas Americanas</strong>
+                        <small>Oferta válida até o fim do mês</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <nav class="bottom-nav">
+                <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                <a href="#recompensas-screen" class="nav-item active"><i class="fas fa-gift"></i> Recompensas</a>
+                <a href="#perfil-screen" class="nav-item"><i class="fas fa-user"></i> Perfil</a>
+            </nav>
+
+        </div>
+
+        <div class="screen" id="perfil-screen" style="display: none;">
+
+            <div class="content perfil-content">
+
+                <div class="perfil-header">
+                    <img src="https://i.imgur.com/Asa22sM.png" alt="Ana Silva" class="profile-pic">
+                    <h3>Olá, Ana Silva!</h3>
+                    <i class="fas fa-bell"></i>
+                </div>
+
+                <div class="consumo-ring">
+                    <p>Dentro da meta</p>
+                    <div class="ring-chart">
+                        <span>Consumo atual</span>
+                        <strong>120 <small>kWh</small></strong>
+                    </div>
+                    <div class="meta-info">
+                        <span>Meta do mês: <strong>150 kWh</strong></span>
+                        <span>Economia: <strong>10% vs mês anterior</strong></span>
+                    </div>
+                </div>
+
+                <div class="perfil-grid">
+                    <div class="grid-item"><i class="fas fa-star"></i> Meus Eco Pontos</div>
+                    <div class="grid-item"><i class="fas fa-trophy"></i> Recompensas disponíveis</div>
+                    <div class="grid-item">Ranking</div>
+                    <div class="grid-item">Desafios ativos</div>
+                </div>
+
+                <div class="notificacoes">
+                    <h4>Notificações em destaque</h4>
+                    <div class="notificacao-cards">
+                        <div class="card warning">
+                            <p>Seu consumo está aumentando! Tente reduzir nas próximas horas.</p>
+                            <div class="card info">
+                                <p>Dica: Lembre-se de desligar a TV da tomada!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <nav class="bottom-nav">
+                    <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                    <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                    <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                    <a href="#perfil-screen" class="nav-item active"><i class="fas fa-user"></i> Perfil</a>
+                </nav>
+
+            </div>
+
+            <div class="screen" id="troca-screen" style="display: none;">
+
+                <div class="content troca-content">
+
+                    <div>
+
+                    </div>
+
+                </div>
+
+                <nav class="bottom-nav">
+                    <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                    <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                    <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                    <a href="#perfil-screen" class="nav-item active"><i class="fas fa-user"></i> Perfil</a>
+                </nav>
+
+            </div>
+
+        </div>
+
+        <div class="screen" id="troca-screen" style="display: none;">
+
+            <div class="content troca-content">
+
+                <div>
+
+                </div>
+
+            </div>
+
+            <nav class="bottom-nav">
+                <a href="#home-screen" class="nav-item"><i class="fas fa-home"></i> Home</a>
+                <a href="#consumo-screen" class="nav-item"><i class="fas fa-chart-line"></i> Consumo</a>
+                <a href="#recompensas-screen" class="nav-item"><i class="fas fa-gift"></i> Recompensas</a>
+                <a href="#perfil-screen" class="nav-item active"><i class="fas fa-user"></i> Perfil</a>
+            </nav>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
